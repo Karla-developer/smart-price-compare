@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/recommend.ts": {
+      "runtime": "nodejs20.x"
+    }
+  }
+}
