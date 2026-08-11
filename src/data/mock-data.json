@@ -1,0 +1,158 @@
+[
+  {
+    "id": "auriculares-bt-01",
+    "name": "Auriculares Bluetooth NoiseOff X200",
+    "category": "Audio",
+    "offers": [
+      {
+        "store": "ByteBazaar",
+        "price": 45999,
+        "currency": "CLP",
+        "shipping": "Gratis",
+        "reputation": 4.6,
+        "url": "https://bytebazaar.example.com/producto/auriculares-x200"
+      },
+      {
+        "store": "MegaCompra",
+        "price": 42500,
+        "currency": "CLP",
+        "shipping": "$3.200 (2-3 días)",
+        "reputation": 3.9,
+        "url": "https://megacompra.example.com/p/auriculares-x200"
+      },
+      {
+        "store": "ClickYa",
+        "price": 47990,
+        "currency": "CLP",
+        "shipping": "Gratis",
+        "reputation": 4.8,
+        "url": "https://clickya.example.com/item/auriculares-x200"
+      },
+      {
+        "store": "TiendaNube Sur",
+        "price": 44200,
+        "currency": "CLP",
+        "shipping": "$1.800 (5-7 días)",
+        "reputation": 3.5,
+        "url": "https://tiendanube-sur.example.com/auriculares-x200"
+      },
+      {
+        "store": "OfertaExpress",
+        "price": 41999,
+        "currency": "CLP",
+        "shipping": "$4.500 (1 día)",
+        "reputation": 3.2,
+        "url": "https://ofertaexpress.example.com/auriculares-x200"
+      }
+    ]
+  },
+  {
+    "id": "notebook-14-ryzen",
+    "name": "Notebook 14\" Ryzen 5 8GB/512GB",
+    "category": "Computación",
+    "offers": [
+      {
+        "store": "ByteBazaar",
+        "price": 689999,
+        "currency": "CLP",
+        "shipping": "Gratis",
+        "reputation": 4.6,
+        "url": "https://bytebazaar.example.com/producto/notebook-14-ryzen"
+      },
+      {
+        "store": "MegaCompra",
+        "price": 654900,
+        "currency": "CLP",
+        "shipping": "$8.500 (3-5 días)",
+        "reputation": 3.9,
+        "url": "https://megacompra.example.com/p/notebook-14-ryzen"
+      },
+      {
+        "store": "ClickYa",
+        "price": 699000,
+        "currency": "CLP",
+        "shipping": "Gratis",
+        "reputation": 4.8,
+        "url": "https://clickya.example.com/item/notebook-14-ryzen"
+      },
+      {
+        "store": "OfertaExpress",
+        "price": 639990,
+        "currency": "CLP",
+        "shipping": "$12.000 (2 días)",
+        "reputation": 3.2,
+        "url": "https://ofertaexpress.example.com/notebook-14-ryzen"
+      }
+    ]
+  },
+  {
+    "id": "cafetera-electrica-espresso",
+    "name": "Cafetera Espresso Automática BrewPro",
+    "category": "Hogar",
+    "offers": [
+      {
+        "store": "TiendaNube Sur",
+        "price": 129900,
+        "currency": "CLP",
+        "shipping": "$2.900 (4-6 días)",
+        "reputation": 3.5,
+        "url": "https://tiendanube-sur.example.com/cafetera-brewpro"
+      },
+      {
+        "store": "MegaCompra",
+        "price": 118500,
+        "currency": "CLP",
+        "shipping": "$3.500 (3-5 días)",
+        "reputation": 3.9,
+        "url": "https://megacompra.example.com/p/cafetera-brewpro"
+      },
+      {
+        "store": "ClickYa",
+        "price": 134900,
+        "currency": "CLP",
+        "shipping": "Gratis",
+        "reputation": 4.8,
+        "url": "https://clickya.example.com/item/cafetera-brewpro"
+      },
+      {
+        "store": "ByteBazaar",
+        "price": 121990,
+        "currency": "CLP",
+        "shipping": "Gratis",
+        "reputation": 4.6,
+        "url": "https://bytebazaar.example.com/producto/cafetera-brewpro"
+      }
+    ]
+  },
+  {
+    "id": "zapatillas-running-flow",
+    "name": "Zapatillas Running FlowStep Pro",
+    "category": "Indumentaria",
+    "offers": [
+      {
+        "store": "ClickYa",
+        "price": 74990,
+        "currency": "CLP",
+        "shipping": "Gratis",
+        "reputation": 4.8,
+        "url": "https://clickya.example.com/item/flowstep-pro"
+      },
+      {
+        "store": "OfertaExpress",
+        "price": 68990,
+        "currency": "CLP",
+        "shipping": "$3.900 (1-2 días)",
+        "reputation": 3.2,
+        "url": "https://ofertaexpress.example.com/flowstep-pro"
+      },
+      {
+        "store": "MegaCompra",
+        "price": 71500,
+        "currency": "CLP",
+        "shipping": "$2.500 (3-4 días)",
+        "reputation": 3.9,
+        "url": "https://megacompra.example.com/p/flowstep-pro"
+      }
+    ]
+  }
+]

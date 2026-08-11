@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply font-body;
+  }
+  body {
+    @apply bg-ink-950 text-paper bg-grain;
+    background-size: 18px 18px;
+  }
+}
+
+@layer components {
+  /* Tarjetas */
+  .ticket {
+    position: relative;
+    @apply bg-ink-900 border border-dashed border-ink-700 rounded-md;
+  }
+  .ticket::before,
+  .ticket::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 16px;
+    height: 16px;
+    background: theme("colors.ink.950");
+    border: 1px solid theme("colors.ink.700");
+    border-radius: 9999px;
+    transform: translateY(-50%);
+  }
+  .ticket::before {
+    left: -9px;
+  }
+  .ticket::after {
+    right: -9px;
+  }
+}
